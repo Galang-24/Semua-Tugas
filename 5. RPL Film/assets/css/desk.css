@@ -1,0 +1,135 @@
+/* header */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+main {
+    background-color: #2d2d2d;
+    width: 100%;
+}
+header {
+    background: url('../img/bg/main.jpg');
+    height: 20vh;
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    color: white;
+    flex-direction: column;
+}
+nav {
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.7);
+    justify-content: space-between;
+    width: 100%;
+    position: fixed;
+}
+header div {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+header div h3 {
+    background-color: rgb(255, 153, 0);
+    padding: 5px;
+    border-radius: 10px;
+}
+nav h1 {
+    border: 2px solid whitesmoke;
+    font-weight: bold;
+    border-radius: 5px;
+    padding: 5px;
+    margin: 10px;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+}
+nav ul li {
+    margin: 10px;
+
+}
+nav ul li a{
+    color: rgb(255, 255, 255);
+    background-color: orange;
+    text-decoration: none;
+    border-radius: 20px;
+    margin: 2px;
+    padding: 7px;
+    font-weight: bold;
+    width: 200px;
+    height: 100px;
+    border: 4px solid;
+    border-color: #2d2d2d #2d2d2d #2d2d2d #2d2d2d;
+}
+nav ul li a:hover{
+    color: rgb(255, 255, 255);
+    background-color: tomato;
+}
+/* header */
+/* section */
+.superhero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.superhero .card img{
+    width: 200px;
+}
+.superhero .card {
+    margin: 15px;
+}
+a{
+    background-color: orange;
+    padding: 6px;
+    border: none;
+    width: 200px;
+    border-radius: 10px;
+    font-weight: bold;
+    color: white;
+    border-color: #2d2d2d #2d2d2d #2d2d2d #2d2d2d;
+    text-align: center;
+}
+a:hover{
+    background-color: tomato;
+}
+section h1 {
+    text-decoration: underline;
+    text-align: center;
+    color: white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.des{
+    color: white;
+    font-weight: 500;
+    text-align: justify;
+}
+footer{
+    background-color: rgb(44, 29, 17);
+    width: 98.4%;
+    padding: 10px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+}
+div p{
+    width: 90%;
+    height: 90%;
+    margin-left: 70px;
+}
+section a {
+    margin-bottom: 15px;
+    text-decoration: none;
+    margin-top: 3px;
+}
+div button{
+    background-color: orange;
+    padding: 10px;
+    border-radius: 15px;
+    color: white;
+
+}
